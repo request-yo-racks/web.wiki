@@ -36,6 +36,11 @@ Requirements:
 
 * [Jest](https://jestjs.io/) seems to be the preferred testing framework for React.
 
+### Coverage
+
+* [Jest](https://jestjs.io/) has embedded support for coverage
+* [Istanbul](https://istanbul.js.org/) is another popular library
+
 ## Component Libraries
 
 Our main component libraries will be:
@@ -62,7 +67,7 @@ Projects must implement the following CI tasks
 * Static analyzers
 * Documentation: (See above section)
 * Unit test: (See above section)
-* Coverage
+* Coverage: (See above section)
 
 
 ## Resources
