@@ -6,9 +6,20 @@ This page is used to help us research how to best convert our web application fr
 
 ## Scaffolding
 
-We need a tool to help us quickly setup our projects. We want to ensure we can create PWA and when applicable building them as static websites.
+We need a tool to help us quickly setup our projects. We want to ensure we can create PWAs and when applicable building them as static websites. [React Starter Project](https://www.javascriptstuff.com/react-starter-projects/) lists **A LOT** of options.
+
+Requirements:
+* Create a PWA, PRPL pattern
+* Shell app
+* Router
+* State management (redux)
+* Service worker
+* Dev/prod environment
+* Preconfigured tests
+* Webpack
 
 [React Static](https://react-static.js.org/docs/#quick-start) seems to be perfect for the task.
+[Netx.js](https://nextjs.org/) is a very popular one and well documented.
 
 ## Documentation
 
