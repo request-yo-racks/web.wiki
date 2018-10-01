@@ -1,6 +1,6 @@
 This page is used to help us research how to best convert our web application from Polymer to ReactJS. The goal is to have a parity match, but also to push it to the next level by improving where we previously failed.
 
-## General
+## General recommendations
 
 * Use ES Classes
 * Manage types with [PropType](https://reactjs.org/docs/typechecking-with-proptypes.html)
