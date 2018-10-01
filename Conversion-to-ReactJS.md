@@ -25,7 +25,7 @@ Our main component libraries will be:
 * https://ant.design/
 * https://mobile.ant.design/
 
-## List of components that we need to (re)create (_or fin an alternative for_):
+## List of components that we need to (re)create (_or find an alternative for_):
 
 * Header
 * Footer
