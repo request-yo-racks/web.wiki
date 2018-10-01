@@ -12,11 +12,17 @@ We need a tool to help us quickly setup our projects. We want to ensure we can c
 
 ## Documentation
 
-* [Docsify](https://docsify.js.org/#/)
+### General
+* [Docsify](https://docsify.js.org/#/) is a very cool tool to generate documentation from Markdown without even a building step!
+
+### Components
+* [Styleguidist](https://github.com/styleguidist/react-styleguidist) provides a great way to create a living style guide as well as documenting components
+* [Storybook](https://storybook.js.org/) Seems to be a very popular alternative to Styleguidist. 
+    * It even comes wtih a nive website to [learn it](https://www.learnstorybook.com/)!
 
 ## Testing
 
-* [Jest](https://jestjs.io/)
+* [Jest](https://jestjs.io/) seems to be the preferred testing framework for React.
 
 ## Component Libraries
 
