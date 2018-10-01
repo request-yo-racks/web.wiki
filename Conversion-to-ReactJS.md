@@ -1,22 +1,22 @@
 This page is used to help us research how to best convert our web application from Polymer to ReactJS. The goal is to have a parity match, but also to push it to the next level by improving where we previously failed.
 
-## Resources
+## General
 
-* [Awesome React](https://github.com/enaqx/awesome-react)
+* Use ES Classes
+* Manage types with [PropType](https://reactjs.org/docs/typechecking-with-proptypes.html)
+* Manage styling with plain CSS or [CSSNext](http://cssnext.io/)
 
 ## Scaffolding
 
 We need a tool to help us quickly setup our projects. We want to ensure we can create PWAs and when applicable building them as static websites. [React Starter Project](https://www.javascriptstuff.com/react-starter-projects/) lists **A LOT** of options.
 
 Requirements:
-* Create a PWA, PRPL pattern
-* Shell app
+* Create a PWA(PRPL pattern, Service worker, Shell app)
 * Router
-* State management (redux)
-* Service worker
-* Dev/prod environment
-* Preconfigured tests
+* State management (Redux)
 * Webpack
+  * Dev/prod environment
+  * Pre-configured tests
 
 [React Static](https://react-static.js.org/docs/#quick-start) seems to be perfect for the task.
 [Netx.js](https://nextjs.org/) is a very popular one and well documented.
@@ -50,3 +50,8 @@ Our main component libraries will be:
 * Nearby businesses list
 * Email templatizer
 * Email preview
+
+## Resources
+
+* [Awesome React](https://github.com/enaqx/awesome-react)
+
