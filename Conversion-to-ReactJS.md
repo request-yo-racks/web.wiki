@@ -56,6 +56,8 @@ Our main component libraries will be:
 * Header
 * Footer
 * Localizer - The map with the marker return a location used to populate the list of nearby businesses.
+  * Would probably be a good time to switch to MapBox
+  * [React Mapbox GL](https://alex3165.github.io/react-mapbox-gl/)
 * Nearby businesses list
 * Email templatizer
 * Email preview
