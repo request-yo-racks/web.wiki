@@ -20,7 +20,7 @@ Requirements:
   * Pre-configured tests
 
 [React Static](https://react-static.js.org/docs/#quick-start) seems to be perfect for the task.
-[Netx.js](https://nextjs.org/) is a very popular one and well documented.
+[Next.js](https://nextjs.org/) is a very popular one and well documented.
 
 ## Documentation
 
