@@ -4,6 +4,7 @@ This page is used to help us research how to best convert our web application fr
 
 * Use ES Classes
 * Manage types with [PropType](https://reactjs.org/docs/typechecking-with-proptypes.html)
+* Manage state with [Redux](https://redux.js.org/basics/usagewithreact)
 * Manage styling with plain CSS or [CSSNext](http://cssnext.io/)
 
 ## Scaffolding
