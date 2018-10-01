@@ -52,6 +52,19 @@ Our main component libraries will be:
 * Email templatizer
 * Email preview
 
+## CI tasks:
+
+Projects must implement the following CI tasks
+* Formatter: [Prettier](https://prettier.io/)
+* Linters
+  * Code: [ESLint](https://eslint.org/)
+  * Docs: 
+* Static analyzers
+* Documentation: (See above section)
+* Unit test: (See above section)
+* Coverage
+
+
 ## Resources
 
 * [Awesome React](https://github.com/enaqx/awesome-react)
