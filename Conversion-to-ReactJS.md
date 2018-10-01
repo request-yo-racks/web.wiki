@@ -19,8 +19,11 @@ Requirements:
   * Dev/prod environment
   * Pre-configured tests
 
-[React Static](https://react-static.js.org/docs/#quick-start) seems to be perfect for the task.
-[Next.js](https://nextjs.org/) is a very popular one and well documented.
+Contenders:
+* [React Static](https://react-static.js.org/docs/#quick-start) seems to be perfect for the task.
+* [Next.js](https://nextjs.org/) is a very popular one and well documented.
+* [React Boilerplate](https://github.com/react-boilerplate/react-boilerplate)
+* [React PWA](https://github.com/Atyantik/react-pwa). At least the name is spot on!
 
 ## Documentation
 
