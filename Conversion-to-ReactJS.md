@@ -22,7 +22,7 @@ Requirements:
 Contenders:
 * [React Static](https://react-static.js.org/docs/#quick-start) seems to be perfect for the task.
 * [Next.js](https://nextjs.org/) is a very popular one and well documented.
-* [React Boilerplate](https://github.com/react-boilerplate/react-boilerplate)
+* [React Boilerplate](https://github.com/react-boilerplate/react-boilerplate) Is the 4th most popular and apparently PWA enabled.
 * [React PWA](https://github.com/Atyantik/react-pwa). At least the name is spot on!
 
 ## Documentation
