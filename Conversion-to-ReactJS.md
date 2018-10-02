@@ -68,9 +68,10 @@ Projects must implement the following CI tasks
 * Formatter: [Prettier](https://prettier.io/)
 * Linters
   * Code: [ESLint](https://eslint.org/)
-  * Docs: 
+  * Docs: ?
 * Static analyzers
-* Documentation: (See above section)
+  * [Deepscan](https://deepscan.io/home/)
+* Documentation: ? (See above section)
 * Unit test: [Jest](https://jestjs.io/) (See above section)
 * Coverage: [Jest](https://jestjs.io/) (See above section)
 
