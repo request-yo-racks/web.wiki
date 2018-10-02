@@ -71,8 +71,8 @@ Projects must implement the following CI tasks
   * Docs: 
 * Static analyzers
 * Documentation: (See above section)
-* Unit test: (See above section)
-* Coverage: (See above section)
+* Unit test: [Jest](https://jestjs.io/) (See above section)
+* Coverage: [Jest](https://jestjs.io/) (See above section)
 
 
 ## Resources
