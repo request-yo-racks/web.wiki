@@ -5,7 +5,6 @@ This page is used to help us research how to best convert our web application fr
 * Use ES Classes
 * Manage types with [PropType](https://reactjs.org/docs/typechecking-with-proptypes.html)
 * Manage state with [Redux](https://redux.js.org/basics/usagewithreact)
-* Manage styling with plain CSS or [CSSNext](http://cssnext.io/)
 
 ## Scaffolding
 
@@ -24,6 +23,13 @@ Contenders:
 * [Next.js](https://nextjs.org/) is a very popular one and well documented.
 * [React Boilerplate](https://github.com/react-boilerplate/react-boilerplate) Is the 4th most popular and apparently PWA enabled.
 * [React PWA](https://github.com/Atyantik/react-pwa). At least the name is spot on!
+
+## Styling
+
+To manage CSS in react, it was recommend to use plain CSS. However some other options are available:
+
+* [CSSNext](http://cssnext.io/) which allows to use future CSS syntax
+* [Emotion](https://emotion.sh) which allows to do CSS-in-JS which is very React-like
 
 ## Documentation
 
