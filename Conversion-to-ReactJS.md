@@ -28,7 +28,7 @@ Contenders:
 
 To manage CSS in react, it was recommend to use plain CSS. However some other options are available:
 
-* [CSSNext](http://cssnext.io/) which allows to use future CSS syntax
+* [PostCSS](https://postcss.org/)+[CSSNext](http://cssnext.io/) which allows to use future CSS syntax and so much more!
 * [Emotion](https://emotion.sh) which allows to do CSS-in-JS which is very React-like
 
 ## Documentation
