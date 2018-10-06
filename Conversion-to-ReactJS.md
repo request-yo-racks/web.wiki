@@ -86,4 +86,4 @@ Projects must implement the following CI tasks
 
 * [Awesome React](https://github.com/enaqx/awesome-react)
 * [Next.js, Vs Gatsby Vs React-Static](https://medium.com/@tannerlinsley/%EF%B8%8F-introducing-react-static-a-progressive-static-site-framework-for-react-3470d2a51ebc)
-
+* [Modernizr](https://modernizr.com/) to detect browser features in a clean way
