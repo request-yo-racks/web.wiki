@@ -115,6 +115,6 @@ Projects must implement the following CI tasks
 
 #### Coverage
 
-* [Jest](https://jestjs.io/) has embedded support for coverage
+* [Istabul](https://istanbul.js.org/)
 
 
