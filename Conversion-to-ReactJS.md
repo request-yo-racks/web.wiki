@@ -38,7 +38,6 @@ Contenders:
 
 To manage CSS in react, it was recommend to use plain CSS. However some other options are available:
 
-* [PostCSS](https://postcss.org/)+[CSSNext](http://cssnext.io/) which allows to use future CSS syntax and so much more!
 * [Emotion](https://emotion.sh) which allows to do CSS-in-JS which is very React-like
 
 ## Documentation
@@ -47,9 +46,9 @@ To manage CSS in react, it was recommend to use plain CSS. However some other op
 * [Docsify](https://docsify.js.org/#/) is a very cool tool to generate documentation from Markdown without even a building step!
 
 ### Components
-* [Styleguidist](https://github.com/styleguidist/react-styleguidist) provides a great way to create a living style guide as well as documenting components
+
 * [Storybook](https://storybook.js.org/) Seems to be a very popular alternative to Styleguidist. 
-    * It even comes wtih a nive website to [learn it](https://www.learnstorybook.com/)!
+    * It even comes with a nice website to [learn it](https://www.learnstorybook.com/)!
 
 ## Testing
 
@@ -58,9 +57,10 @@ To manage CSS in react, it was recommend to use plain CSS. However some other op
 ### Coverage
 
 * [Jest](https://jestjs.io/) has embedded support for coverage
-* [Istanbul](https://istanbul.js.org/) is another popular library
 
 ## Component Libraries
+
+We want to use component libraries using css-in-js for our own components. It would be nice to have a component library using the same technology (but not required).
 
 Our main component libraries will be:
 
@@ -84,12 +84,14 @@ Projects must implement the following CI tasks
 * Formatter: [Prettier](https://prettier.io/)
 * Linters
   * Code: [ESLint](https://eslint.org/)
-  * Docs: ?
+  * Docs: [ESLint](https://eslint.org/)
 * Static analyzers
   * [Deepscan](https://deepscan.io/home/)
-* Documentation: ? (See above section)
-* Unit test: [Jest](https://jestjs.io/) (See above section)
-* Coverage: [Jest](https://jestjs.io/) (See above section)
+* Documentation: 
+  * Docsify
+  * Storybook
+* Unit test: [Jest](https://jestjs.io/)
+* Coverage: [Jest](https://jestjs.io/)
 
 
 ## Resources
@@ -97,3 +99,22 @@ Projects must implement the following CI tasks
 * [Awesome React](https://github.com/enaqx/awesome-react)
 * [Next.js, Vs Gatsby Vs React-Static](https://medium.com/@tannerlinsley/%EF%B8%8F-introducing-react-static-a-progressive-static-site-framework-for-react-3470d2a51ebc)
 * [Modernizr](https://modernizr.com/) to detect browser features in a clean way
+
+## Discarded technologies
+
+### Styling
+
+* [PostCSS](https://postcss.org/)+[CSSNext](http://cssnext.io/) which allows to use future CSS syntax and so much more!
+
+### Documentation
+
+#### Components
+* [Styleguidist](https://github.com/styleguidist/react-styleguidist) provides a great way to create a living style guide as well as documenting components
+
+### Testing
+
+#### Coverage
+
+* [Jest](https://jestjs.io/) has embedded support for coverage
+
+
