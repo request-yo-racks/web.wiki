@@ -27,6 +27,13 @@ Contenders:
 * [React Boilerplate](https://github.com/react-boilerplate/react-boilerplate) Is the 4th most popular and apparently PWA enabled.
 * [React PWA](https://github.com/Atyantik/react-pwa). At least the name is spot on!
 
+| Name                 | Performance | PWA | Accessibility | Best Practices | SEO |
+|----------------------|-------------|-----|---------------|----------------|-----|
+| react-static emotion | 0           | 15  | 86            | 93             | 80  |
+| react-pwa            | 70          | 23  | 100           | 93             | 100 |
+| react boiler-plate   | 1           | 19  | 72            | 93             | 90  |
+| nextjs sw-precache   | 96          | 62  | 65            | 93             | 56  |
+
 ## Styling
 
 To manage CSS in react, it was recommend to use plain CSS. However some other options are available:
