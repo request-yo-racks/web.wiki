@@ -27,13 +27,15 @@ Contenders:
 * [React Boilerplate](https://github.com/react-boilerplate/react-boilerplate) Is the 4th most popular and apparently PWA enabled.
 * [React PWA](https://github.com/Atyantik/react-pwa). At least the name is spot on!
 
-| Name                 | Performance | PWA | Accessibility | Best Practices | SEO |
-|----------------------|-------------|-----|---------------|----------------|-----|
-| create-react-app     | 100         | 50  | 79            | 93             | 80  |
-| nextjs sw-precache   | 96          | 62  | 65            | 93             | 56  |
-| react-pwa            | 70          | 23  | 100           | 93             | 100 |
-| react-static emotion | 0           | 15  | 86            | 93             | 80  |
-| react boiler-plate   | 1           | 19  | 72            | 93             | 90  |
+### Lighthouse audits
+
+| Name                 | Performance | PWA | Accessibility | Best Practices | SEO | Avg |
+|----------------------|-------------|-----|---------------|----------------|-----|-----|
+| create-react-app     | 100         | 50  | 79            | 93             | 80  | 80  |
+| react-pwa            | 70          | 23  | 100           | 93             | 100 | 77  |
+| nextjs sw-precache   | 96          | 62  | 65            | 93             | 56  | 74  |
+| react-static emotion | 0           | 15  | 86            | 93             | 80  | 68  |
+| react boiler-plate   | 1           | 19  | 72            | 93             | 90  | 55  |
 
 
 ## Styling
