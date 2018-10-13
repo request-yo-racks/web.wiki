@@ -57,6 +57,7 @@ To manage CSS in react, it was recommend to use plain CSS. However some other op
 ## Testing
 
 * [Jest](https://jestjs.io/) seems to be the preferred testing framework for React.
+* [Enzyme](https://github.com/airbnb/enzyme) is a JavaScript Testing utility for React that makes it easier to assert, manipulate, and traverse your React Components' output.
 
 ### Coverage
 
