@@ -30,14 +30,23 @@ Contenders:
 ### Lighthouse audits
 
 | Name                  | Performance | PWA | Accessibility | Best Practices | SEO | Avg | Avg (no perf) |
-|-----------------------|-------------|-----|---------------|----------------|-----|-----|----------------|
-| create-react-app      | 100         | 50  | 79            | 93             | 80  | 80  | 75
-| react-pwa             | 70          | 23  | 100           | 93             | 100 | 77  | 79
-| nextjs w/ sw-precache | 96          | 62  | 65            | 93             | 56  | 74  | 69
-| nextjs                | 59          | 46  | 80            | 87             | 78  | 70  | 73
-| react-static emotion  | 0           | 15  | 86            | 93             | 80  | 68  | 68
-| react boiler-plate    | 1           | 19  | 72            | 93             | 90  | 55  | 55
+|-----------------------|-------------|-----|---------------|----------------|-----|-----|---------------|
+| react-pwa             | 70          | 23  | 100           | 93             | 100 | 77  | 79            |
+| create-react-app (2.0)| 100         | 50  | 79            | 93             | 80  | 80  | 75            |
+| nextjs                | 59          | 46  | 80            | 87             | 78  | 70  | 73 (77 w/ sw) |
+| nextjs w/ sw-precache | 96          | 62  | 65            | 93             | 56  | 74  | 69            |
+| react-static emotion  | 0           | 15  | 86            | 93             | 80  | 68  | 68            |
+| react boiler-plate    | 1           | 19  | 72            | 93             | 90  | 55  | 55            |
 
+`react-pwa` does everything well, except PWA... 😕 
+
+`create-react-app` performs pretty well, but lacks a lot of functionalities an tends to lag behind with time as they aim for barebone react and stability.
+
+So the next contender in line is `nextjs`. It scores pretty high, especially if we add the service worker. As a result, we are going to start with it and add the functionalities we need to reach a score >95 in each categories.
+The "Building a Progressive Web App with Next.js" tutorial [part 1](https://able.bio/drenther/building-a-progressive-web-app-with-nextjs-part-i--00edasw) [part 2](https://able.bio/drenther/building-a-progressive-web-app-with-nextjs-part-ii--98ojk46) provides good information to help us achieve our goal.
+
+Action items:
+* Find a way to save the changes and be able to port them to any new application we would start with next.js.
 
 ## Styling
 
