@@ -29,13 +29,14 @@ Contenders:
 
 ### Lighthouse audits
 
-| Name                 | Performance | PWA | Accessibility | Best Practices | SEO | Avg |
-|----------------------|-------------|-----|---------------|----------------|-----|-----|
-| create-react-app     | 100         | 50  | 79            | 93             | 80  | 80  |
-| react-pwa            | 70          | 23  | 100           | 93             | 100 | 77  |
-| nextjs sw-precache   | 96          | 62  | 65            | 93             | 56  | 74  |
-| react-static emotion | 0           | 15  | 86            | 93             | 80  | 68  |
-| react boiler-plate   | 1           | 19  | 72            | 93             | 90  | 55  |
+| Name                  | Performance | PWA | Accessibility | Best Practices | SEO | Avg | Avg (no perf) |
+|-----------------------|-------------|-----|---------------|----------------|-----|-----|----------------|
+| create-react-app      | 100         | 50  | 79            | 93             | 80  | 80  | 75
+| react-pwa             | 70          | 23  | 100           | 93             | 100 | 77  | 79
+| nextjs w/ sw-precache | 96          | 62  | 65            | 93             | 56  | 74  | 69
+| nextjs                | 59          | 46  | 80            | 87             | 78  | 70  | 73
+| react-static emotion  | 0           | 15  | 86            | 93             | 80  | 68  | 68
+| react boiler-plate    | 1           | 19  | 72            | 93             | 90  | 55  | 55
 
 
 ## Styling
