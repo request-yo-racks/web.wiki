@@ -29,14 +29,14 @@ Contenders:
 
 ### Lighthouse audits
 
-| Name                  | Performance | PWA | Accessibility | Best Practices | SEO | Avg | Avg (no perf) |
-|-----------------------|-------------|-----|---------------|----------------|-----|-----|---------------|
-| react-pwa             | 70          | 23  | 100           | 93             | 100 | 77  | 79            |
-| create-react-app (2.0)| 100         | 50  | 79            | 93             | 80  | 80  | 75            |
-| nextjs                | 59          | 46  | 80            | 87             | 78  | 70  | 73 (77 w/ sw) |
-| nextjs w/ sw-precache | 96          | 62  | 65            | 93             | 56  | 74  | 69            |
-| react-static emotion  | 0           | 15  | 86            | 93             | 80  | 68  | 68            |
-| react boiler-plate    | 1           | 19  | 72            | 93             | 90  | 55  | 55            |
+| Name                   | Perf | PWA     | A11Y | Best Pract. | SEO | Avg | Avg (no perf) |
+|------------------------|------|---------|------|-------------|-----|-----|---------------|
+| react-pwa              | 70   | 23      | 100  | 93          | 100 | 77  | 79            |
+| create-react-app (2.0) | 100  | 50      | 79   | 93          | 80  | 80  | 75            |
+| nextjs                 | 59   | 46 (62) | 80   | 87          | 78  | 70  | 73 (77 w/ sw) |
+| nextjs w/ sw-precache  | 96   | 62      | 65   | 93          | 56  | 74  | 69            |
+| react-static emotion   | 0    | 15      | 86   | 93          | 80  | 68  | 68            |
+| react boiler-plate     | 1    | 19      | 72   | 93          | 90  | 55  | 55            |
 
 `react-pwa` does everything well, except PWA... 😕 
 
